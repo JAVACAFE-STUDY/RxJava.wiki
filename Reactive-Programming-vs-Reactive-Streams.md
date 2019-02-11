@@ -1,9 +1,5 @@
-# Reactive Programming vs. Reactive Streams
-### Reactive Programming
-* A programming paradigm (just like object-oriented programming, functional programming, or procedural programming)
-### Reactive Streams
-* A specification (just like JPA or JDBC)
 # Reactive Programming
+* A programming paradigm (just like object-oriented programming, functional programming, or procedural programming)
 ### Why?
 * Seconds of response time -> millisecond response times
 * Hours of offline maintenance -> 100% uptime
@@ -23,6 +19,7 @@
 > Responsive, Resilient, Elastic는 시스템 아키텍쳐 관점과 연관이 높음 (Microservices, Docker, Kubernates)
 <br/>상대적으로 Message Driven이 프로그래밍 관점과 연관이 높음 (Failures as Messages, Back Pressure, Non-Blocking)
 # Reactive Streams
+* A specification (just like JPA or JDBC)
 ### Reactive Stream API for JAVA
 * Publisher
 ```java
