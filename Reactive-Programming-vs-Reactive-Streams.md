@@ -6,6 +6,9 @@
 * Tens of servers -> Thousands of servers
 * Gigabytes of data -> Petabytes of data
 ### Reactive Manifesto (https://www.reactivemanifesto.org)
+> Published on July 15th of 2013. (v1.0)
+<br/>Published on September 16 2014. (v2.0)
+
 ![](https://www.reactivemanifesto.org/images/reactive-traits.svg)
 * Responsive (응답성)
   * 시스템이 가능한 즉각적으로 응답하는 것
