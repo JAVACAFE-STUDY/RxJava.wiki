@@ -1,7 +1,7 @@
 # RXJava 프로그래밍
 ## 사전 학습
 [Reactive Programming vs Reactive Streams](./Reactive-Programming-vs-Reactive-Streams)  
-[자바 람다 표현식](자바_람다_표현식) 
+[자바 람다 표현식](자바_람다_표현식)  
 [메서드 레퍼런스](메서드_레퍼런스)
 ## Chapter 1 리액티브 프로그래밍 소개 
 * 1.1 리액티브 프로그래밍 
