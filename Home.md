@@ -21,8 +21,8 @@
 * 1.6 마치며 
 ## Chapter 2 Observable 처음 만들기 
 * [2.1 Observable 클래스](2.1-Observable-클래스) 
-  * 2.1.1 just() 함수 
-  * 2.1.2 subscribe() 함수와 Disposable 객체 
+  * [2.1.1 just() 함수](2.1.1-just()-함수)
+  * [2.1.2 subscribe() 함수와 Disposable 객체](2.1.2-subscribe()-함수와-Disposable-객체)
   * 2.1.3 create() 함수 
   * 2.1.4 fromArray() 함수 
   * 2.1.5 fromIterable() 함수 
