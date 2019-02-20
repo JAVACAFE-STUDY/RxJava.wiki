@@ -58,10 +58,9 @@ Second: 5
 
 ### Back pressure
 
-뜨거운 Overservable에는 배압을 고려해야 함(?)
 > 배압은 Observable에서 데이터를 발행하는 속도와 구독자가 처리하는 속도의 차이가 클 때 발생
-
-`Flowable`이라는 특화 클래스에서 배압을 처리 (8장에서 자세히)
+- 뜨거운 Overservable에는 배압을 고려해야 함(?)
+- `Flowable`이라는 특화 클래스에서 배압을 처리 (8장에서 자세히)
 
 
 ## 차가운 Observable을 뜨거운 Observable 객체로 변환 하는 방법
