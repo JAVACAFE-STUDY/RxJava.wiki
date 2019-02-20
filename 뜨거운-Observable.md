@@ -63,7 +63,7 @@ Second: 5
 - `Flowable`이라는 특화 클래스에서 배압을 처리 (8장에서 자세히)
 
 
-## 차가운 Observable을 뜨거운 Observable 객체로 변환 하는 방법
+## Cold Observable을 Hot Observable 객체로 변환 하는 방법
 
 - `Subject` 객체를 만들기 (2.5에서 자세히)
 - `ConnectableObservable` 클래스 활용 (2.6에서 자세히)
