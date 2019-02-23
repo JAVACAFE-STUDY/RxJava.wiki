@@ -30,9 +30,9 @@
   * [2.1.7 fromFuture() 함수](2.1.7-fromFuture()-함수)
   * [2.1.8 fromPubilsher() 함수](2.1.8-fromPubilsher()-함수)
 * [2.2 Single 클래스](2.2)
-  * [2.2.1 just() 함수](2.2)
-  * [2.2.2 Observable에서 Single 클래스 사용](2.2) 
-  * [2.2.3 Single 클래스의 올바른 사용 방법](2.2)
+  * [2.2.1 just() 함수](2.2#just-함수)
+  * [2.2.2 Observable에서 Single 클래스 사용](2.2#observable에서-single-클래스-사용) 
+  * [2.2.3 Single 클래스의 올바른 사용 방법](2.2#single-클래스-올바른-사용-방법)
 * [2.3 Maybe 클래스](2.3-Maybe-클래스)
 * [2.4 뜨거운 Observable](%EB%9C%A8%EA%B1%B0%EC%9A%B4-Observable)
 * 2.5 Subject 클래스 
