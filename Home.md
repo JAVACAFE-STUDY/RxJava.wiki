@@ -1,10 +1,10 @@
 # RXJava 프로그래밍
 ## 사전 학습
-[Reactive Programming vs Reactive Streams](./Reactive-Programming-vs-Reactive-Streams)  
-[자바 람다 표현식](자바_람다_표현식)  
-[메서드 레퍼런스](메서드-레퍼런스)
-[스트림](https://github.com/JAVACAFE-STUDY/RxJava/wiki/Stream)
-[함수 인터페이스](%ED%95%A8%EC%88%98%ED%98%95-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
+* [Reactive Programming vs Reactive Streams](./Reactive-Programming-vs-Reactive-Streams)
+* [자바 람다 표현식](자바_람다_표현식)
+* [메서드 레퍼런스](메서드-레퍼런스)
+* [스트림](https://github.com/JAVACAFE-STUDY/RxJava/wiki/Stream)
+* [함수형 인터페이스](%ED%95%A8%EC%88%98%ED%98%95-%EC%9D%B8%ED%84%B0%ED%8E%98%EC%9D%B4%EC%8A%A4)
 ## Chapter 1 리액티브 프로그래밍 소개 
 * 1.1 리액티브 프로그래밍 
   * 1.1.1 자바 언어와 리액티브 프로그래밍 
