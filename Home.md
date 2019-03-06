@@ -52,13 +52,13 @@
   * 3.4.1 데이터 쿼리하기 
 * 3.5 마치며 
 ## Chapter 4 리액티브 연산자의 활용 
-* [4.1 생성 연산자] (생성-연산자)
-  * [4.1.1 interval() 함수] (interval()-함수)
-  * [4.1.2 timer() 함수] (timer()-함수)
-  * [4.1.3 range() 함수] (range()-함수)
-  * [4.1.4 intervalRange() 함수] (intervalRange()-함수)
-  * [4.1.5 defer() 함수] (defer()-함수)
-  * [4.1.6 repeat() 함수] (repeat()-함수)
+* [4.1 생성 연산자](생성-연산자)
+  * [4.1.1 interval() 함수](interval()-함수)
+  * [4.1.2 timer() 함수](timer()-함수)
+  * [4.1.3 range() 함수](range()-함수)
+  * [4.1.4 intervalRange() 함수](intervalRange()-함수)
+  * [4.1.5 defer() 함수](defer()-함수)
+  * [4.1.6 repeat() 함수](repeat()-함수)
 * 4.2 변환 연산자 
   * 4.2.1 concatMap() 함수 
   * 4.2.2 switchMap() 함수 
