@@ -3,7 +3,8 @@
 ## 마블 다이어그램
 
 ![](http://reactivex.io/documentation/operators/images/timer.c.png)
-timer() 함수는 interval() 함수의 첫번째 값인 0L 객체를 발행
+
+- timer() 함수는 interval() 함수의 첫번째 값인 0L 객체를 발행
 
 ## 원형
 
@@ -26,6 +27,7 @@ Observable<String> source = Observable.timer(500L, TimeUnit.MILLISECONDS)
         });
 source.subscribe(Log::it);
 ```
+
 ```console
 RxComputationThreadPool-1 | 732 | value = 2019/03/06 22:45:33
 ```
