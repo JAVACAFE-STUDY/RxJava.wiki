@@ -13,7 +13,7 @@
 public static Observable<Long> timer(long delay, TimeUnit unit)
 ```
 
-- 현재의 스레드가 아닌 계산을 위한 별도의 스레드에서 동작
+- 현재 스레드가 아닌 계산을 위한 별도의 스레드에서 동작
 
 ## 예제
 
