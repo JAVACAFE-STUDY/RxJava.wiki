@@ -12,8 +12,8 @@ interval() 함수는 주어진 시간 간격으로 0부터 1씩 증가하는 Lon
 public static Observable<Long> interval(long period, TimeUnit unit)
 public static Observable<Long> interval(long initialDelay, long period, TimeUnit unit)
 ```
+- 현재의 스레드가 아닌 계산을 위한 별도의 스레드에서 동작
 - 보통 initialDelay는 초기 지연 시간 없이 바로 데이터를 발행하기 위해 사용 (0으로 입력))
-- SchedulerSupport.COMPUTATION은 현재의 스레드가 아닌 계산을 위한 별도의 스레드에서 동작
 ```java
 @SchedulerSupport(SchedulerSupport.CUSTOM)
 public static Observable<Long> interval(long period, TimeUnit unit, Scheduler scheduler)
