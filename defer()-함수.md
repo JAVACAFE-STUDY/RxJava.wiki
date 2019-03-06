@@ -17,11 +17,6 @@ public static <T> Observable<T> defer(Callable<? extends ObservableSource<? exte
 - 현재 스레드에서 동작
 - Callable 객체를 인자로 받아 subscribe()이 호출 할 때까지 call() 메서드의 호출을 미룸
 
-```java
-@SchedulerSupport(SchedulerSupport.CUSTOM)
-public static Observable<Long> intervalRange(long start, long count, long initialDelay, long period, TimeUnit unit, Scheduler scheduler)
-```
-
 ## 예제
 
 ### #1
