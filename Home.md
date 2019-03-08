@@ -59,11 +59,11 @@
   * [4.1.4 intervalRange() 함수](intervalRange()-함수)
   * [4.1.5 defer() 함수](defer()-함수)
   * [4.1.6 repeat() 함수](repeat()-함수)
-* 4.2 변환 연산자 
-  * 4.2.1 concatMap() 함수 
-  * 4.2.2 switchMap() 함수 
-  * 4.2.3 groupBy() 함수 
-  * 4.2.4 scan() 함수 
+* [4.2 변환 연산자](4.2)
+  * [4.2.1 concatMap() 함수](4.2#concatmap-함수)
+  * [4.2.2 switchMap() 함수](4.2#switchmap-함수)
+  * [4.2.3 groupBy() 함수]()
+  * [4.2.4 scan() 함수]()
 * 4.3 결합 연산자 
   * 4.3.1 zip() 함수 
   * 4.3.2 combineLatest() 함수 
