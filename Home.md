@@ -64,11 +64,11 @@
   * [4.2.2 switchMap() 함수](4.2#switchmap-함수)
   * [4.2.3 groupBy() 함수](4.2#groupby-함수)
   * [4.2.4 scan() 함수](4.2#scan-함수)
-* 4.3 결합 연산자 
-  * 4.3.1 zip() 함수 
-  * 4.3.2 combineLatest() 함수 
-  * 4.3.3 merge() 함수 
-  * 4.3.4 concat() 함수 
+* [4.3 결합 연산자](4.3-결합-연산자)
+  * [4.3.1 zip() 함수](4.3.1-zip()-함수) 
+  * [4.3.2 combineLatest() 함수](4.3.2-combineLatest()-함수)
+  * [4.3.3 merge() 함수](4.3.3-merge()-함수)
+  * [4.3.4 concat() 함수](4.3.4-concat()-함수)
 * [4.4 조건 연산자](4.4-조건-연산자)
   * [4.4.1 amb() 함수](4.4.1-amb()-함수)
   * [4.4.2 takeUntil() 함수](4.4.2-takeUntil()-함수)
