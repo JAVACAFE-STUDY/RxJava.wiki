@@ -36,15 +36,15 @@
   * [2.2.3 Single 클래스의 올바른 사용 방법](2.2#single-클래스-올바른-사용-방법)
 * [2.3 Maybe 클래스](2.3-Maybe-클래스)
 * [2.4 뜨거운 Observable](%EB%9C%A8%EA%B1%B0%EC%9A%B4-Observable)
-* [2.5 Subject 클래스] 
+* [2.5 Subject 클래스](2.5 Subject 클래스)
   * 2.5.1 AsyncSubject 클래스 
   * 2.5.2 BehaviorSubject 클래스 
   * 2.5.3 PublishSubject 클래스 
   * 2.5.4 ReplaySubject 클래스 
-* 2.6 ConnectableObservable 클래스 
+* [2.6 ConnectableObservable 클래스](2.6 ConnectableObservable 클래스)
 * 2.7 마치며 
 ## Chapter 3 리액티브 연산자 입문 
-* 3.1 map() 함수 
+* [3.1 map() 함수](3.1 map() 함수) 
 * [3.2 flatMap() 함수](3.2-flatMap()) 
   * [3.2.1 구구단 만들기](3.2-flatMap()) 
 * [3.3 filter() 함수](3.3-filter()-함수) 
@@ -74,7 +74,7 @@
   * [4.4.2 takeUntil() 함수](4.4.2-takeUntil()-함수)
   * [4.4.3 skipUntil() 함수](4.4.3-skipUntil()-함수)
   * 4.4.4 all() 함수 
-* 4.5 수학 및 기타 연산자 
+* [4.5 수학 및 기타 연산자](4.5-수학-및-기타-연산자)
   * 4.5.1 수학 함수 
   * 4.5.2 delay() 함수 
   * 4.5.3 timeInterval() 함수 
