@@ -36,7 +36,7 @@
   * [2.2.3 Single 클래스의 올바른 사용 방법](2.2#single-클래스-올바른-사용-방법)
 * [2.3 Maybe 클래스](2.3-Maybe-클래스)
 * [2.4 뜨거운 Observable](%EB%9C%A8%EA%B1%B0%EC%9A%B4-Observable)
-* 2.5 Subject 클래스 
+* [2.5 Subject 클래스] 
   * 2.5.1 AsyncSubject 클래스 
   * 2.5.2 BehaviorSubject 클래스 
   * 2.5.3 PublishSubject 클래스 
