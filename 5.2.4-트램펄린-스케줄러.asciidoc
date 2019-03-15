@@ -1,0 +1,28 @@
+* 새로운 스레드를 생성하지 않고, 현재 스레드의 무한한 크기의 대기행렬을 생성하는 스케줄러
+
+
+[source, java]
+----
+Integer[] orgs = {1, 2, 3};
+Observable<Integer> source = Observable.fromArray(orgs);
+
+//Subscription #1
+source.subscribeOn(Schedulers.trampoline())
+        .map(data -> "<<" + data + ">>")
+        .subscribe(log::info);
+
+//Subscription #2
+source.subscribeOn(Schedulers.trampoline())
+        .map(data -> "##" + data + "##")
+        .subscribe(log::info);
+
+TimeUnit.SECONDS.sleep(1);
+
+
+21:13:02.010 [main] INFO net.chandol.study.rxjava.chapter05.TrampolineSchedulerExample - <<1>>
+21:13:02.012 [main] INFO net.chandol.study.rxjava.chapter05.TrampolineSchedulerExample - <<2>>
+21:13:02.013 [main] INFO net.chandol.study.rxjava.chapter05.TrampolineSchedulerExample - <<3>>
+21:13:02.015 [main] INFO net.chandol.study.rxjava.chapter05.TrampolineSchedulerExample - ##1##
+21:13:02.015 [main] INFO net.chandol.study.rxjava.chapter05.TrampolineSchedulerExample - ##2##
+21:13:02.015 [main] INFO net.chandol.study.rxjava.chapter05.TrampolineSchedulerExample - ##3##
+----
