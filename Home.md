@@ -120,12 +120,12 @@
   * 7.2.3 retry() 함수 
   * 7.2.4 retryUntil() 함수 
   * 7.2.5 retryWhen() 함수 
-* 7.3 흐름 제어 
-  * 7.3.1 sample() 함수 
-  * 7.3.2 buffer() 함수 
-  * 7.3.3 throttleFirst()와 throttleLast() 함수 
-  * 7.3.4 window() 함수 
-  * 7.3.5 debounce() 함수 
+* [7.3 흐름 제어](7.3-흐름제어)
+  * [7.3.1 sample() 함수](7.3-흐름제어)
+  * [7.3.2 buffer() 함수](7.3-흐름제어)
+  * [7.3.3 throttleFirst()와 throttleLast() 함수](7.3-흐름제어)
+  * [7.3.4 window() 함수](7.3-흐름제어)
+  * [7.3.5 debounce() 함수] (7.3-흐름제어)
 * 7.4 마치며 
 ## Chapter 8 테스팅과 Flowable 
 * 8.1 JUnit 5 활용 
