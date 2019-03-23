@@ -110,7 +110,7 @@
   * 6.4.3 해결책 3: CompositeDisposable 클래스 이용 
 * 6.5 마치며 
 ## Chapter 7 디버깅과 예외 처리 
-* 7.1 디버깅 
+* [7.1 디버깅](7.1-디버깅) 
   * 7.1.1 doOnNext(), doOnComplete(), doOnError() 함수 
   * 7.1.2 doOnEach() 함수 
   * 7.1.3 doOnSubscribe(), doOnDispose(), 기타 함수 
