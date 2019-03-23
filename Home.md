@@ -111,9 +111,9 @@
 * 6.5 마치며 
 ## Chapter 7 디버깅과 예외 처리 
 * [7.1 디버깅](7.1-디버깅) 
-  * 7.1.1 doOnNext(), doOnComplete(), doOnError() 함수 
-  * 7.1.2 doOnEach() 함수 
-  * 7.1.3 doOnSubscribe(), doOnDispose(), 기타 함수 
+  * [7.1.1 doOnNext(), doOnComplete(), doOnError() 함수](7.1-디버깅#711-doonnext-dooncomplete-doonerror-함수)
+  * [7.1.2 doOnEach() 함수](7.1-디버깅#712-dooneach-함수)
+  * [7.1.3 doOnSubscribe(), doOnDispose(), 기타 함수](7.1-디버깅#713-doonsubscribe-doondispose-기타-함수)
 * 7.2 예외 처리 
   * 7.2.1 onErrorReturn() 함수 
   * 7.2.2 onErrorResumeNext() 함수 
