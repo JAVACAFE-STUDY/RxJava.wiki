@@ -71,6 +71,7 @@ void assertFailureAndMessage() {
 ### awaitDone() 
 
 - interval() 함수처럼 비동기로 동작하는 Observable 코드를 테스트
+- onComplete() 함수를 호출할 때까지 기다림
 
 ```java
 @DisplayName("test Observable.interval()")
