@@ -114,12 +114,12 @@
   * [7.1.1 doOnNext(), doOnComplete(), doOnError() 함수](7.1-디버깅#711-doonnext-dooncomplete-doonerror-함수)
   * [7.1.2 doOnEach() 함수](7.1-디버깅#712-dooneach-함수)
   * [7.1.3 doOnSubscribe(), doOnDispose(), 기타 함수](7.1-디버깅#713-doonsubscribe-doondispose-기타-함수)
-* 7.2 예외 처리 
-  * 7.2.1 onErrorReturn() 함수 
-  * 7.2.2 onErrorResumeNext() 함수 
-  * 7.2.3 retry() 함수 
-  * 7.2.4 retryUntil() 함수 
-  * 7.2.5 retryWhen() 함수 
+* [7.2 예외 처리](7.2-예외-처리)
+  * [7.2.1 onErrorReturn() 함수](7.2.1-onErrorReturn()-함수) 
+  * [7.2.2 onErrorResumeNext() 함수](7.2.2-onErrorResumeNext()-함수)
+  * [7.2.3 retry() 함수](7.2.3-retry()-함수)
+  * [7.2.4 retryUntil() 함수](7.2.4-retryUntil()-함수)
+  * [7.2.5 retryWhen() 함수](7.2.5-retryWhen()-함수)
 * [7.3 흐름 제어](7.3-흐름제어)
   * [7.3.1 sample() 함수](7.3-흐름제어)
   * [7.3.2 buffer() 함수](7.3-흐름제어)
