@@ -128,8 +128,8 @@
   * [7.3.5 debounce() 함수](7.3-흐름제어)
 * 7.4 마치며 
 ## Chapter 8 테스팅과 Flowable 
-* 8.1 JUnit 5 활용 
-* 8.2 TestObserver 클래스 
+* [8.1 JUnit 5 활용](JUnit-5-활용)
+* [8.2 TestObserver 클래스](TestObserver-클래스)
 * 8.3 비동기 코드 테스트 
 * 8.4 Flowable 클래스 
   * 8.4.1 Observable과 Flowable의 선택 기준 
