@@ -131,7 +131,7 @@
 * [8.1 JUnit 5 활용](JUnit-5-활용)
 * [8.2 TestObserver 클래스](TestObserver-클래스)
 * 8.3 비동기 코드 테스트 
-* 8.4 Flowable 클래스 
-  * 8.4.1 Observable과 Flowable의 선택 기준 
-  * 8.4.2 Flowable을 활용한 배압 이슈 대응 
+* [8.4 Flowable 클래스 ](8.4)
+  * [8.4.1 Observable과 Flowable의 선택 기준 ](8.4)
+  * [8.4.2 Flowable을 활용한 배압 이슈 대응 ](8.4)
 * 8.5 마치며
